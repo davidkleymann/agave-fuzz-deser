@@ -8599,12 +8599,20 @@ name = "solana-fuzz"
 version = "0.0.0"
 dependencies = [
  "agave-votor-messages",
+ "arbitrary",
  "libfuzzer-sys",
+ "solana-bls-signatures",
  "solana-entry",
  "solana-gossip",
+ "solana-hash 4.4.0",
  "solana-ledger",
+ "solana-pubkey 4.2.0",
+ "solana-short-vec",
  "solana-storage-proto",
+ "solana-transaction",
+ "solana-transaction-status",
  "solana-version",
+ "solana-wincode-varint",
  "wincode",
 ]
 

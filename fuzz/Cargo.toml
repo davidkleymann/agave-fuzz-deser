@@ -8,14 +8,22 @@ edition = "2024"
 cargo-fuzz = true
 
 [dependencies]
+arbitrary.workspace = true
 libfuzzer-sys = "0.4"
 wincode.workspace = true
 agave-votor-messages.workspace = true
+solana-bls-signatures.workspace = true
 solana-entry.workspace = true
 solana-gossip.workspace = true
+solana-hash.workspace = true
 solana-ledger.workspace = true
+solana-pubkey.workspace = true
+solana-short-vec.workspace = true
 solana-storage-proto.workspace = true
+solana-transaction.workspace = true
+solana-transaction-status.workspace = true
 solana-version.workspace = true
+solana-wincode-varint.workspace = true
 
 [[bin]]
 name = "custom_deser_roundtrip"
